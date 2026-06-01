@@ -4,6 +4,17 @@ A full-stack, production-ready Inventory & Order Management System built with **
 
 ---
 
+## Live Links
+
+| Resource | URL |
+|---|---|
+| Frontend Hosted URL | https://inventory-order-management-system-u791.onrender.com |
+| Backend API Hosted URL | https://inventory-backend-aqcd.onrender.com |
+| Backend Docker Hub Image | https://hub.docker.com/r/sucharitapal04/inventory-backend |
+| GitHub Repository | https://github.com/sucharita-pal-04/-Inventory-Order-Management-System |
+
+---
+
 ## Tech Stack
 
 | Layer | Technology |
